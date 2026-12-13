@@ -1,6 +1,4 @@
 ts_utc,race,state,county,kind,added,batch_net,batch_margin,county_pct_in,race_pct_in,needle,dem_votes,rep_votes
-2026-11-04T04:45:08+00:00,MN-senate,MN,Pope,county,697,-235,-33.7,28.7,27.3,4.44,231,466
-2026-11-04T04:45:08+00:00,MN-senate,MN,Pennington,county,664,-239,-36.1,29.4,27.3,4.44,212,452
 2026-11-04T04:45:08+00:00,MN-senate,MN,Koochiching,county,645,-170,-26.4,25.4,27.3,4.44,237,408
 2026-11-04T04:45:08+00:00,MN-senate,MN,Chippewa,county,637,-217,-34.1,30.6,27.3,4.44,210,427
 2026-11-04T04:45:08+00:00,MN-senate,MN,Cottonwood,county,589,-251,-42.7,29.8,27.3,4.44,169,420
@@ -5999,3 +5997,5 @@ ts_utc,race,state,county,kind,added,batch_net,batch_margin,county_pct_in,race_pc
 2026-11-18T03:58:31+00:00,IA-governor,IA,Wright,correction,-316,334,,100.0,100.0,11.08,,
 2026-11-18T12:30:09+00:00,NV-governor,NV,Statewide total,statewide,216619,253270,116.9,,83.1,12.26,216619,0
 2026-11-18T12:30:09+00:00,NV-governor,NV,Clark,correction,-216619,-253195,,68.9,83.1,12.26,,
+2026-12-13T06:24:39+00:00,LA-house-5,LA,Statewide total,statewide,144217,-22785,-15.8,,100.0,-15.8,60716,83501
+2026-12-13T06:24:39+00:00,LA-house-6,LA,Statewide total,statewide,142223,-18068,-12.7,,100.0,-12.69,62077,80146
